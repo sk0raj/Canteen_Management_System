@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="270" viewBox="0 0 500 270">
+<rect width="500" height="270" fill="#fff"/>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#555"/></marker></defs>
+<g font-family="Arial,sans-serif" font-size="10" fill="#111" stroke="#555" stroke-width="1.2" text-anchor="middle">
+<rect x="18" y="10" width="92" height="28" rx="5" fill="#fff"/><text x="64" y="28" stroke="none">Administrator</text><rect x="204" y="10" width="92" height="28" rx="5" fill="#fff"/><text x="250" y="28" stroke="none">Staff</text><rect x="390" y="10" width="92" height="28" rx="5" fill="#fff"/><text x="436" y="28" stroke="none">Student</text>
+<rect x="10" y="78" width="105" height="46" rx="8" fill="#fff"/><text x="62" y="96" stroke="none"><tspan x="62">1. Sign-in and</tspan><tspan x="62" dy="13">role routing</tspan></text>
+<rect x="135" y="78" width="105" height="46" rx="8" fill="#fff"/><text x="187" y="96" stroke="none"><tspan x="187">2. Manage</tspan><tspan x="187" dy="13">menus</tspan></text>
+<rect x="260" y="78" width="105" height="46" rx="8" fill="#fff"/><text x="312" y="96" stroke="none"><tspan x="312">3. Reviews</tspan><tspan x="312" dy="13">and alerts</tspan></text>
+<rect x="385" y="78" width="105" height="46" rx="8" fill="#fff"/><text x="437" y="96" stroke="none"><tspan x="437">4. Orders</tspan><tspan x="437" dy="13">and tokens</tspan></text>
+<rect x="180" y="156" width="140" height="42" rx="8" fill="#fff"/><text x="250" y="173" stroke="none"><tspan x="250">5. Validate and</tspan><tspan x="250" dy="13">redeem token</tspan></text>
+<path d="M20 225h110v30H20zM195 225h110v30H195zM370 225h110v30H370z" fill="#fff"/><text x="75" y="244" stroke="none">Users / canteens</text><text x="250" y="244" stroke="none">Menus / reviews</text><text x="425" y="244" stroke="none">Orders / tokens</text>
+<g fill="none" marker-end="url(#a)"><path d="M64 38V77"/><path d="M250 38L90 77"/><path d="M436 38L90 77"/><path d="M115 101H134"/><path d="M240 101H259"/><path d="M365 101H384"/><path d="M437 124L300 155"/><path d="M187 124L215 155"/><path d="M62 124V224"/><path d="M187 124L220 224"/><path d="M312 124L270 224"/><path d="M437 124L430 224"/></g></g></svg>

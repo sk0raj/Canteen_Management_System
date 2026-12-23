@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220">
+<rect width="420" height="220" fill="#fff"/>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#555"/></marker></defs>
+<g font-family="Arial,sans-serif" font-size="11" text-anchor="middle" fill="#111" stroke="#555" stroke-width="1.2">
+<rect x="125" y="8" width="170" height="30" rx="7" fill="#fff"/><text x="210" y="27" stroke="none">Admin / Staff / Student</text>
+<rect x="137" y="58" width="146" height="30" rx="7" fill="#fff"/><text x="210" y="77" stroke="none">Console interface · main.py</text>
+<rect x="111" y="108" width="194" height="38" rx="7" fill="#fff"/><text x="208" y="124" stroke="none"><tspan x="208">Application services</tspan><tspan x="208" dy="13">auth · menus · reviews · orders</tspan></text>
+<rect x="15" y="176" width="110" height="30" rx="7" fill="#fff"/><text x="70" y="195" stroke="none">config.py</text>
+<rect x="144" y="176" width="130" height="30" rx="7" fill="#fff"/><text x="209" y="195" stroke="none">database.py</text>
+<rect x="293" y="176" width="112" height="30" rx="7" fill="#fff"/><text x="349" y="195" stroke="none">SQLite file</text>
+<g fill="none" marker-end="url(#a)"><path d="M210 38V57"/><path d="M210 88V107"/><path d="M150 146L105 175"/><path d="M209 146V175"/><path d="M274 191H292"/></g></g></svg>

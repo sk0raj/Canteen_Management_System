@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+<rect width="440" height="220" fill="#fff"/>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#555"/></marker></defs>
+<g font-family="Arial,sans-serif" font-size="10" fill="#111" stroke="#555" stroke-width="1.2" text-anchor="middle">
+<rect x="12" y="20" width="90" height="28" rx="6" fill="#fff"/><text x="57" y="38" stroke="none">Administrator</text>
+<rect x="12" y="92" width="90" height="28" rx="6" fill="#fff"/><text x="57" y="110" stroke="none">Canteen staff</text>
+<rect x="12" y="164" width="90" height="28" rx="6" fill="#fff"/><text x="57" y="182" stroke="none">Student</text>
+<ellipse cx="220" cy="108" rx="90" ry="43" fill="#fff"/><text x="220" y="104" stroke="none"><tspan x="220">Campus Canteen</tspan><tspan x="220" dy="14">Management System</tspan></text>
+<rect x="342" y="92" width="86" height="32" rx="5" fill="#fff"/><text x="385" y="112" stroke="none">SQLite data</text>
+<g fill="none" marker-end="url(#a)"><path d="M102 34L150 81"/><path d="M150 93L102 45"/><path d="M102 106H129"/><path d="M129 116H102"/><path d="M102 178L150 137"/><path d="M150 128L102 187"/><path d="M310 108H341"/></g></g></svg>
